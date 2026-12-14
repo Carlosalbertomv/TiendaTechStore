@@ -113,7 +113,7 @@ export class App {
       .map((item) => `- ${item.product.name} x${item.quantity}: ${this.formatCurrency(item.product.price * item.quantity)}`)
       .join('\n');
     const message = [
-      'Hola, quiero solicitar este pedido/cotización de TechStore:',
+      'Hola, quiero solicitar este pedido/cotización de Nova Tech:',
       items,
       `Total estimado: ${this.formatCurrency(this.cartTotal())}`,
       `Nombre: ${this.customerName}`,
