@@ -1,4 +1,4 @@
-# Nova Tech
+# TechStore
 
 Tienda demostrativa desarrollada con Angular para presentar computadoras, componentes y periféricos en Santa Cruz, Bolivia. Incluye catálogo con búsqueda y filtros, carrito de cotización, formulario de contacto y solicitudes preparadas para enviar por WhatsApp.
 

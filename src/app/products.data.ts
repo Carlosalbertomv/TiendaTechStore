@@ -17,7 +17,7 @@ export const PRODUCTS: Product[] = [
     id: 'desktop-gamer-ryzen',
     name: 'PC Gamer Pulse',
     category: 'Computadoras',
-    brand: 'Nova Tech',
+    brand: 'TechStore',
     description: 'Potencia equilibrada para jugar, crear y transmitir.',
     price: 9690,
     image: 'https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80',
